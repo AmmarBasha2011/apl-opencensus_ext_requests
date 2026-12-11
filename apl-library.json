@@ -1,0 +1,20 @@
+{
+  "name": "opencensus_ext_requests",
+  "package": "opencensus-ext-requests",
+  "version": "1.0.0",
+  "title": "مكتبة opencensus_ext_requests للغة APL",
+  "description": "مكتبة opencensus للغة APL. كلمات عربية للغة APL تلف حزمة opencensus.",
+  "entry": "opencensus_ext_requests_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "opencensus-ext-requests"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "opencensus_ext_requests"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-opencensus_ext_requests"
+}
