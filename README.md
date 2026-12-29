@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة opencensus_ext_requests للغة APL
 
 مكتبة opencensus للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `opencensus`.
